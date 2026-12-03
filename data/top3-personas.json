@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T23:04:37.176359Z",
+  "generated_at": "2026-12-03T16:49:00.900268Z",
   "model": "deepseek-v4-flash",
   "personas": [
     {
@@ -17,42 +17,22 @@
   ],
   "items": [
     {
-      "story_id": "story_1bbe7e88d4d8",
-      "title": "推出 MolmoWeb 2：用强化学习推进开放式视觉网页智能体 / Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "story_id": "story_a280d69b77a0",
+      "title": "Molmo 3：让开源视觉语言模型具备 3D 理解与定位能力 / Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
       "rank": 1,
       "reviews": {
         "cynic": {
-          "score": 66,
-          "review": "名里带了 open，博客里要是没有权重、数据配方和完整评测，那就只是又一篇「我们也很开放」。"
+          "score": 76,
+          "review": "开源权重加3D定位是真东西，但demo里几个场景经不经得起换数据集，还得等复现。"
         },
         "paper-police": {
-          "score": 50,
-          "review": "只有官方博客一篇，未见论文、代码仓库与可复现跑分，等开源和第三方评测。"
+          "score": 55,
+          "review": "HF 上有权重可查，但仅一篇官方博客，无论文与第三方跑分，3D 评测仍待复现。"
         },
         "pragmatic": {
-          "score": 80,
-          "review": "视觉网页智能体开源了权重，可先拿来跑自家网页任务的基线，省一轮自研。"
-        }
-      }
-    },
-    {
-      "story_id": "story_2bee3ae39c79",
-      "title": "pull_request_target 将于 12 月 2 日起强制执行 / pull_request_target enforcement begins December 2",
-      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-      "rank": 2,
-      "reviews": {
-        "cynic": {
-          "score": 70,
-          "review": "这个容易误伤的安全隐患存在了五年，现在才设默认保险，至于哪些仓库算“受影响”，依然没说清。"
-        },
-        "paper-police": {
-          "score": 62,
-          "review": "官方 changelog 有日期和影响范围，但单一来源、无技术细则与迁移指引，难核实具体行为。"
-        },
-        "pragmatic": {
-          "score": 80,
-          "review": "公开仓库用 pull_request_target 的，今天就该查 workflows，别等 12 月 2 日流水线突然"
+          "score": 82,
+          "review": "开源可下载，做机器人/空间定位的直接能试，3D grounding 是新能力。"
         }
       }
     },
@@ -60,7 +40,7 @@
       "story_id": "story_1b355164d681",
       "title": "AI 使用量 REST API 支持按模型拆分 Token / Per-model token breakdown in the AI usage REST API",
       "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
-      "rank": 3,
+      "rank": 2,
       "reviews": {
         "cynic": {
           "score": 72,
@@ -73,6 +53,26 @@
         "pragmatic": {
           "score": 72,
           "review": "按模型拆token后能算清各模型成本，做AI账单看板的可以直接接。"
+        }
+      }
+    },
+    {
+      "story_id": "story_f4feb45302ef",
+      "title": "VisionPsy2：推动端侧VLM迈向1B以下新前沿 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "rank": 3,
+      "reviews": {
+        "cynic": {
+          "score": 68,
+          "review": "参数压到1B以下有真功夫，端侧实测、功耗和延迟敢不敢一起晒？"
+        },
+        "paper-police": {
+          "score": 50,
+          "review": "仅一篇官方博客称亚1B性能，无论文无第三方复现，需模型卡与基准明细。"
+        },
+        "pragmatic": {
+          "score": 70,
+          "review": "低于1B的端侧VLM，权重在HF可直接下载试用；先测你设备的量化和延迟再决定。"
         }
       }
     }
