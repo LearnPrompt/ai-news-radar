@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:02:44.449552Z",
+  "generated_at": "2026-12-04T02:18:35.598650Z",
   "model": "deepseek-v4-flash",
   "personas": [
     {
@@ -17,10 +17,30 @@
   ],
   "items": [
     {
+      "story_id": "story_ab4d0bd84b03",
+      "title": "Copilot 代码审查：依赖漏洞与许可证合规扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+      "rank": 1,
+      "reviews": {
+        "cynic": {
+          "score": 64,
+          "review": "漏洞数据本就出自 Dependabot，Copilot 只是给这套数据配了一张会写 PR 评论的嘴。"
+        },
+        "paper-police": {
+          "score": 32,
+          "review": "更新日志只讲功能上线，检出率、误报率一概没有，进仓库实测再说。"
+        },
+        "pragmatic": {
+          "score": 85,
+          "review": "PR 里直接查依赖漏洞和许可证，省掉单独接 SCA 工具的活，团队今天就能开。"
+        }
+      }
+    },
+    {
       "story_id": "story_a280d69b77a0",
       "title": "Molmo 3：让开源视觉语言模型具备 3D 理解与定位能力 / Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "url": "https://huggingface.co/blog/allenai/molmo3",
-      "rank": 1,
+      "rank": 2,
       "reviews": {
         "cynic": {
           "score": 76,
@@ -37,42 +57,22 @@
       }
     },
     {
-      "story_id": "story_3dd6adce1a07",
-      "title": "Gemini API 新增对话中途指令功能 / Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "rank": 2,
-      "reviews": {
-        "cynic": {
-          "score": 72,
-          "review": "中途改指令算实用，但这是接口便利，不是模型能力飞跃。"
-        },
-        "paper-police": {
-          "score": 48,
-          "review": "官方博客宣布API功能，文档可查可实测，但无论文无基准，等开发者实测再定论。"
-        },
-        "pragmatic": {
-          "score": 82,
-          "review": "对话中途插指令，能省一轮重发上下文，Agent 和多轮应用今天就能接。"
-        }
-      }
-    },
-    {
-      "story_id": "story_f4feb45302ef",
-      "title": "VisionPsy2：推动端侧VLM迈向1B以下新前沿 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "story_id": "story_a2d44ec5bb33",
+      "title": "将 Azure DevOps、Trello、Cypress 等接入 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
       "rank": 3,
       "reviews": {
         "cynic": {
-          "score": 68,
-          "review": "参数压到1B以下有真功夫，端侧实测、功耗和延迟敢不敢一起晒？"
+          "score": 62,
+          "review": "接一圈第三方工具就发 changelog，权限范围和数据流向一个字没提。"
         },
         "paper-police": {
-          "score": 50,
-          "review": "仅一篇官方博客称亚1B性能，无论文无第三方复现，需模型卡与基准明细。"
+          "score": 48,
+          "review": "官方 changelog 只说明接入哪些服务，没给兼容性测试或使用评测，功能存在但效果无从验证。"
         },
         "pragmatic": {
-          "score": 70,
-          "review": "低于1B的端侧VLM，权重在HF可直接下载试用；先测你设备的量化和延迟再决定。"
+          "score": 82,
+          "review": "Copilot 能读 Azure DevOps 和 Trello 看板了，团队若已用这些工具，值得配上试试。"
         }
       }
     }
