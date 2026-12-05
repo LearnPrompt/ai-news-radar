@@ -10,5 +10,6 @@ def test_every_published_page_loads_cloudflare_web_analytics():
     for page in ["index.html", "en/index.html", "classic/index.html", "legacy/index.html"]:
         html = (ROOT / page).read_text(encoding="utf-8")
         head = html.split("</head>", 1)[0]
-        assert 'src="https://static.cloudflareinsights.com/beacon.min.js"' in head, page
+        # 必须 async：defer 脚本按顺序执行，统计请求一挂起，后面的 app.js 就初始化不了。
+        assert '<script async src="https://static.cloudflareinsights.com/beacon.min.js"' in head, page
         assert BEACON in head, page
