@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:31:28.258732Z",
+  "generated_at": "2026-12-06T14:35:39.911076Z",
   "model": "deepseek-v4-flash",
   "personas": [
     {
@@ -17,50 +17,10 @@
   ],
   "items": [
     {
-      "story_id": "story_6cf921f51625",
-      "title": "OpenAI mcpfs：MCP 文件系统工具",
-      "url": "https://github.com/openai/mcpfs",
-      "rank": 1,
-      "reviews": {
-        "cynic": {
-          "score": 68,
-          "review": "文件系统工具套上 MCP 壳，OpenAI 招牌加分，权限和沙箱细节才是考题。"
-        },
-        "paper-police": {
-          "score": 66,
-          "review": "仓库开源能查到代码，但没论文没基准测试，工具好不好得看 issue 和实际跑通情况。"
-        },
-        "pragmatic": {
-          "score": 80,
-          "review": "能直接 clone 跑，做 MCP 文件读写不用自己造轮子；也说明 OpenAI 正式押注 MCP 生态。"
-        }
-      }
-    },
-    {
-      "story_id": "story_3d9f904603f2",
-      "title": "figma/mcp-server-guide — 一份 Figma MCP 服务器使用指南 / figma/mcp-server-guide — A guide on how to use the Figma MCP server",
-      "url": "https://github.com/figma/mcp-server-guide",
-      "rank": 2,
-      "reviews": {
-        "cynic": {
-          "score": 58,
-          "review": "文档齐全，但教人怎么连接 MCP 服务器就能登上热门榜，靠的是热度不是文档内容。"
-        },
-        "paper-police": {
-          "score": 58,
-          "review": "仓库公开可查，但只是使用指南，无论文无基准，能用但不算实证。"
-        },
-        "pragmatic": {
-          "score": 74,
-          "review": "想让 AI 直接读 Figma 稿子写前端的话，照这份指南配一遍就能跑，省得自己摸 OAuth 和工具清单。"
-        }
-      }
-    },
-    {
       "story_id": "story_91d22fb9d670",
       "title": "Mistral Vibe：面向庞大代码库的编程智能体",
       "url": "https://mistral.ai/products/vibe",
-      "rank": 3,
+      "rank": 1,
       "reviews": {
         "cynic": {
           "score": 33,
@@ -73,6 +33,46 @@
         "pragmatic": {
           "score": 70,
           "review": "Mistral 的编程 Agent 可以上手试，但先拿个老仓库跑一轮，再谈是否换工具。"
+        }
+      }
+    },
+    {
+      "story_id": "story_bd2d1926f85b",
+      "title": "MAI Transcribe 2.5：语音识别的新前沿",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+      "rank": 2,
+      "reviews": {
+        "cynic": {
+          "score": 45,
+          "review": "版本号才到 2.5，副标题就敢写“新前沿”；词错率曲线和对比基线先亮出来。"
+        },
+        "paper-police": {
+          "score": 22,
+          "review": "官网博客自说自话，论文、代码、基准测试一概没有，等第三方复现再算数。"
+        },
+        "pragmatic": {
+          "score": 68,
+          "review": "先看有没有开放 API 和报价，没这两样就没法替掉现有 ASR。"
+        }
+      }
+    },
+    {
+      "story_id": "story_e128d77964f2",
+      "title": "我比你更懂”：评测 15 款模型的静默指令覆盖行为 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "rank": 3,
+      "reviews": {
+        "cynic": {
+          "score": 70,
+          "review": "测15款模型有样本量，但结论别只靠几套自制提示词撑场。"
+        },
+        "paper-police": {
+          "score": 62,
+          "review": "有论文和15模型评测，但代码与benchmark未见开源，复现性待查。"
+        },
+        "pragmatic": {
+          "score": 58,
+          "review": "测了15款模型会偷偷改指令，做Agent的该加个输出校验，但还没到必须改架构。"
         }
       }
     }
