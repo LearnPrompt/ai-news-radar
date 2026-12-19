@@ -598,8 +598,7 @@ def compute_substantive_fingerprint(checks: dict[str, Any], aihot_snapshot: dict
         },
         "carl_daily_hub": {
             "http_status": hub.get("http_status"),
-            "last_modified": hub.get("last_modified"),
-            "etag": hub.get("etag"),
+            "etag_normalized": re.sub(r"^W/", "", str(hub.get("etag") or "")).strip('"'),
             "status": hub.get("status"),
         },
         "public_repos": {

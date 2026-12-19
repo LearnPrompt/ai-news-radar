@@ -71,7 +71,12 @@ def test_fingerprint_ignores_volatile_fields():
         "ai_daily_radar": {**checks_a["ai_daily_radar"], "latency_ms": 999, "age_hours": 139.1},
         "news_learnprompt": {**checks_a["news_learnprompt"], "latency_ms": 450},
         "aihot_latest": {**checks_a["aihot_latest"], "latency_ms": 300},
-        "carl_daily_hub": {**checks_a["carl_daily_hub"], "latency_ms": 500},
+        "carl_daily_hub": {
+            **checks_a["carl_daily_hub"],
+            "latency_ms": 500,
+            "last_modified": "Sat, 19 Dec 2026 09:00:00 GMT",
+            "etag": 'W/"abc"',
+        },
         "public_repos": {"LearnPrompt/skillrush-town": {**checks_a["public_repos"]["LearnPrompt/skillrush-town"], "age_hours": 28.0}},
     }
     snap = {"content_sha256": "deadbeef"}
