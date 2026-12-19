@@ -1,0 +1,58 @@
+name: Cloud Pulse Guard
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Every 6 hours at minute 15 (UTC): 00:15, 06:15, 12:15, 18:15
+    # Offset from Update AI News Snapshot (:17) to minimize push contention.
+    - cron: "15 */6 * * *"
+
+concurrency:
+  group: cloud-pulse-guard-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  pulse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Run zero-secret cloud pulse guard
+        id: pulse
+        env:
+          # Built-in GitHub Actions token (no custom secrets required); raises public API rate limit.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/cloud_pulse_guard.py \
+            --json-out data/cloud-pulse-latest.json \
+            --md-out data/cloud-pulse-latest.md
+
+      - name: Commit snapshot if substantive state changed
+        if: steps.pulse.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cloud-pulse-latest.json data/cloud-pulse-latest.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "chore(pulse): update cloud pulse snapshot"
+          for attempt in 1 2 3; do
+            git push && exit 0
+            echo "push rejected (attempt $attempt), rebasing onto latest remote..."
+            git pull --rebase origin "${GITHUB_REF_NAME}" || { git rebase --abort || true; exit 1; }
+          done
+          git push
