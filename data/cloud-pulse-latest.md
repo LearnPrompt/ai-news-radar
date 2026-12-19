@@ -1,24 +1,20 @@
 # Cloud Pulse Guard — Public Freshness & Snapshot Report
 
-- **Checked (UTC)**: `2026-12-19T05:16:20Z`
-- **Checked (Beijing)**: `2026-12-19 13:16:20+08:00`
-- **Overall Status**: `WARN_STALE`
-- **Substantive Fingerprint (SHA-256)**: `dfd2c06776d9c9f8…` (`changed=True`)
+- **Checked (UTC)**: `2026-12-19T10:27:26Z`
+- **Checked (Beijing)**: `2026-12-19 18:27:26+08:00`
+- **Overall Status**: `OK`
+- **Substantive Fingerprint (SHA-256)**: `d1195d59ce13b15d…` (`changed=True`)
 
 ## Public Endpoint & Repo Status
 
 | Target | Status | HTTP | Latest Date / Commit | Age (h) | Details |
 |---|---|---:|---|---:|---|
-| [ai-daily-radar-tau.vercel.app](https://ai-daily-radar-tau.vercel.app/data-embed.js) | `STALE` | 200 | `2026-12-13` | 133.27 | days=8, items=30 |
-| [news.learnprompt.pro](https://news.learnprompt.pro/) | `FRESH` | 200 | `2026-12-19T02:11:03Z` | 3.09 | items=265, sites=21 |
+| [ai-daily-radar-tau.vercel.app](https://ai-daily-radar-tau.vercel.app/data-embed.js) | `FRESH` | 200 | `2026-12-19` | 0.0 | days=9, items=29 |
+| [news.learnprompt.pro](https://news.learnprompt.pro/) | `FRESH` | 200 | `2026-12-19T07:52:02Z` | 2.59 | items=241, sites=21 |
 | [aihot.news agent/latest](https://aihot.news/api/v1/agent/latest?limit=30) | `OK` | 200 | `sha:de2f90ff90d8` | - | items=18, changed=False (+0/-0) |
 | [carl-daily-hub.vercel.app](https://carl-daily-hub.vercel.app/) | `UP` | 200 | `Sat, 19 Dec 2026 05:16:27 GMT` | - | HTTP status only (zero auth) |
-| [LearnPrompt/skillrush-town](https://github.com/LearnPrompt/skillrush-town) | `FRESH` | 200 | `ba78a75` (2026-12-18T07:04:15Z) | 22.2 | chore: update clawhub snapshot |
-| [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) | `FRESH` | 200 | `4f9e1c8` (2026-12-18T22:04:56Z) | 7.19 | chore(data): 同步 goodcase 已发布案例（1171 条）与视频 Skill 清单（75 个，2026-12-19） |
-
-## Alerts
-
-- ⚠️ STALE: ai-daily-radar-tau.vercel.app latest date is 2026-12-13 (~133.27h > 36.0h threshold)
+| [LearnPrompt/skillrush-town](https://github.com/LearnPrompt/skillrush-town) | `FRESH` | 200 | `cc30678` (2026-12-19T06:51:45Z) | 3.59 | chore: update clawhub snapshot |
+| [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) | `FRESH` | 200 | `ed1611c` (2026-12-19T06:40:04Z) | 3.79 | chore: refresh site stats and retest posters |
 
 ## AIHOT Latest Top 5 (of 18)
 
