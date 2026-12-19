@@ -1,24 +1,24 @@
 # Cloud Pulse Guard — Public Freshness & Snapshot Report
 
-- **Checked (UTC)**: `2026-12-19T05:14:09Z`
-- **Checked (Beijing)**: `2026-12-19 13:14:09+08:00`
+- **Checked (UTC)**: `2026-12-19T05:16:20Z`
+- **Checked (Beijing)**: `2026-12-19 13:16:20+08:00`
 - **Overall Status**: `WARN_STALE`
-- **Substantive Fingerprint (SHA-256)**: `ae761a6c66bd0b9f…` (`changed=True`)
+- **Substantive Fingerprint (SHA-256)**: `dfd2c06776d9c9f8…` (`changed=True`)
 
 ## Public Endpoint & Repo Status
 
 | Target | Status | HTTP | Latest Date / Commit | Age (h) | Details |
 |---|---|---:|---|---:|---|
-| [ai-daily-radar-tau.vercel.app](https://ai-daily-radar-tau.vercel.app/data-embed.js) | `STALE` | 200 | `2026-12-13` | 133.24 | days=8, items=30 |
-| [news.learnprompt.pro](https://news.learnprompt.pro/) | `FRESH` | 200 | `2026-12-19T02:11:03Z` | 3.05 | items=265, sites=21 |
-| [aihot.news agent/latest](https://aihot.news/api/v1/agent/latest?limit=30) | `OK` | 200 | `sha:de2f90ff90d8` | - | items=18, changed=True (+18/-0) |
-| [carl-daily-hub.vercel.app](https://carl-daily-hub.vercel.app/) | `UP` | 200 | `Sat, 19 Dec 2026 05:14:17 GMT` | - | HTTP status only (zero auth) |
-| [LearnPrompt/skillrush-town](https://github.com/LearnPrompt/skillrush-town) | `FRESH` | 200 | `ba78a75` (2026-12-18T07:04:15Z) | 22.17 | chore: update clawhub snapshot |
-| [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) | `FRESH` | 200 | `4f9e1c8` (2026-12-18T22:04:56Z) | 7.15 | chore(data): 同步 goodcase 已发布案例（1171 条）与视频 Skill 清单（75 个，2026-12-19） |
+| [ai-daily-radar-tau.vercel.app](https://ai-daily-radar-tau.vercel.app/data-embed.js) | `STALE` | 200 | `2026-12-13` | 133.27 | days=8, items=30 |
+| [news.learnprompt.pro](https://news.learnprompt.pro/) | `FRESH` | 200 | `2026-12-19T02:11:03Z` | 3.09 | items=265, sites=21 |
+| [aihot.news agent/latest](https://aihot.news/api/v1/agent/latest?limit=30) | `OK` | 200 | `sha:de2f90ff90d8` | - | items=18, changed=False (+0/-0) |
+| [carl-daily-hub.vercel.app](https://carl-daily-hub.vercel.app/) | `UP` | 200 | `Sat, 19 Dec 2026 05:16:27 GMT` | - | HTTP status only (zero auth) |
+| [LearnPrompt/skillrush-town](https://github.com/LearnPrompt/skillrush-town) | `FRESH` | 200 | `ba78a75` (2026-12-18T07:04:15Z) | 22.2 | chore: update clawhub snapshot |
+| [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) | `FRESH` | 200 | `4f9e1c8` (2026-12-18T22:04:56Z) | 7.19 | chore(data): 同步 goodcase 已发布案例（1171 条）与视频 Skill 清单（75 个，2026-12-19） |
 
 ## Alerts
 
-- ⚠️ STALE: ai-daily-radar-tau.vercel.app latest date is 2026-12-13 (~133.24h > 36.0h threshold)
+- ⚠️ STALE: ai-daily-radar-tau.vercel.app latest date is 2026-12-13 (~133.27h > 36.0h threshold)
 
 ## AIHOT Latest Top 5 (of 18)
 
