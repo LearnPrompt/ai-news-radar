@@ -1,20 +1,20 @@
 # Cloud Pulse Guard — Public Freshness & Snapshot Report
 
-- **Checked (UTC)**: `2026-12-19T10:36:43Z`
-- **Checked (Beijing)**: `2026-12-19 18:36:43+08:00`
+- **Checked (UTC)**: `2026-12-19T12:12:18Z`
+- **Checked (Beijing)**: `2026-12-19 20:12:18+08:00`
 - **Overall Status**: `OK`
-- **Substantive Fingerprint (SHA-256)**: `d1195d59ce13b15d…` (`changed=False`)
+- **Substantive Fingerprint (SHA-256)**: `25d8b3369938ebcf…` (`changed=True`)
 
 ## Public Endpoint & Repo Status
 
 | Target | Status | HTTP | Latest Date / Commit | Age (h) | Details |
 |---|---|---:|---|---:|---|
 | [ai-daily-radar-tau.vercel.app](https://ai-daily-radar-tau.vercel.app/data-embed.js) | `FRESH` | 200 | `2026-12-19` | 0.0 | days=9, items=29 |
-| [news.learnprompt.pro](https://news.learnprompt.pro/) | `FRESH` | 200 | `2026-12-19T07:52:02Z` | 2.74 | items=241, sites=21 |
+| [news.learnprompt.pro](https://news.learnprompt.pro/) | `FRESH` | 200 | `2026-12-19T10:46:36Z` | 1.43 | items=248, sites=21 |
 | [aihot.news agent/latest](https://aihot.news/api/v1/agent/latest?limit=30) | `OK` | 200 | `sha:de2f90ff90d8` | - | items=18, changed=False (+0/-0) |
-| [carl-daily-hub.vercel.app](https://carl-daily-hub.vercel.app/) | `UP` | 200 | `Sat, 19 Dec 2026 05:14:17 GMT` | - | HTTP status only (zero auth) |
-| [LearnPrompt/skillrush-town](https://github.com/LearnPrompt/skillrush-town) | `FRESH` | 200 | `cc30678` (2026-12-19T06:51:45Z) | 3.75 | chore: update clawhub snapshot |
-| [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) | `FRESH` | 200 | `ed1611c` (2026-12-19T06:40:04Z) | 3.94 | chore: refresh site stats and retest posters |
+| [carl-daily-hub.vercel.app](https://carl-daily-hub.vercel.app/) | `UP` | 200 | `Sat, 19 Dec 2026 05:16:27 GMT` | - | HTTP status only (zero auth) |
+| [LearnPrompt/skillrush-town](https://github.com/LearnPrompt/skillrush-town) | `FRESH` | 200 | `cc30678` (2026-12-19T06:51:45Z) | 5.34 | chore: update clawhub snapshot |
+| [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) | `FRESH` | 200 | `ed1611c` (2026-12-19T06:40:04Z) | 5.54 | chore: refresh site stats and retest posters |
 
 ## AIHOT Latest Top 5 (of 18)
 
