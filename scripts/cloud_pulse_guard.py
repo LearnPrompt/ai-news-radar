@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Zero-secret cloud pulse monitor for public AI properties & public API snapshots.
+"""Cloud pulse monitor for public AI properties & public API snapshots.
 
-Uses Python 3 standard library only. Never reads private credentials, cookies,
-private hostnames, or personal data.
+Uses Python 3 standard library only. Optionally reads the built-in GITHUB_TOKEN
+environment variable to raise public GitHub API rate limits; never reads private
+user cookies, private hostnames, or personal data.
 """
 from __future__ import annotations
 
@@ -252,6 +253,11 @@ def check_ai_daily_radar(now: datetime, timeout: float = 20.0) -> dict[str, Any]
     if age_h is None:
         out["error"] = "invalid_latest_date"
         return out
+    item_cnt = out.get("latest_item_count")
+    if item_cnt is not None and int(item_cnt) <= 0:
+        out["status"] = "WARN_EMPTY"
+        out["error"] = "zero_items"
+        return out
     out["status"] = "STALE" if age_h > AI_DAILY_STALE_HOURS else "FRESH"
     return out
 
@@ -307,9 +313,11 @@ def check_news_learnprompt(now: datetime, timeout: float = 20.0) -> dict[str, An
             except ET.ParseError:
                 pass
 
+    used_home_fallback = False
     if gen_dt is None and out["last_modified"]:
         gen_dt = parse_http_date(out["last_modified"])
         if gen_dt:
+            used_home_fallback = True
             out["generated_at_utc"] = iso_utc(gen_dt)
             out["latest_date"] = gen_dt.astimezone(BJ_TZ).strftime("%Y-%m-%d")
 
@@ -318,6 +326,14 @@ def check_news_learnprompt(now: datetime, timeout: float = 20.0) -> dict[str, An
     if gen_dt is None:
         out["status"] = "WARN"
         out["error"] = out["error"] or "latest_timestamp_missing"
+        return out
+    if used_home_fallback:
+        out["status"] = "WARN"
+        out["error"] = out["error"] or "data_json_missing_used_home_header"
+        return out
+    if out.get("total_items") is not None and int(out["total_items"]) <= 0:
+        out["status"] = "WARN_EMPTY"
+        out["error"] = "zero_items"
         return out
 
     age_h = age_hours_from_dt(gen_dt, now)
@@ -767,16 +783,19 @@ def main(argv: list[str] | None = None) -> int:
     }
     fingerprint = compute_substantive_fingerprint(checks, aihot_snapshot)
     changed = (prev_fp is None) or (fingerprint != prev_fp)
+    prev_unchanged = int(previous.get("consecutive_unchanged_runs", 0)) if isinstance(previous, dict) else 0
+    consecutive_unchanged = 0 if changed else (prev_unchanged + 1)
     overall_status, alerts = build_alerts_and_overall(checks)
 
     report = {
-        "schema_version": 1,
+        "schema_version": 2,
         "checked_at_utc": iso_utc(now),
         "checked_at_bj": iso_bj(now),
         "overall_status": overall_status,
         "fingerprint_sha256": fingerprint,
         "previous_fingerprint_sha256": prev_fp,
         "changed_from_previous": changed,
+        "consecutive_unchanged_runs": consecutive_unchanged,
         "alerts": alerts,
         "checks": checks,
         "aihot_snapshot": aihot_snapshot,

@@ -29,17 +29,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run zero-secret cloud pulse guard
+      - name: Run cloud pulse guard (always refresh heartbeat)
         id: pulse
         env:
           # Built-in GitHub Actions token (no custom secrets required); raises public API rate limit.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 scripts/cloud_pulse_guard.py \
+            --force-write \
             --json-out data/cloud-pulse-latest.json \
             --md-out data/cloud-pulse-latest.md
 
-      - name: Commit snapshot if substantive state changed
+      - name: Commit snapshot and heartbeat
         if: steps.pulse.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
@@ -49,10 +50,16 @@ jobs:
             echo "No changes to commit"
             exit 0
           fi
-          git commit -m "chore(pulse): update cloud pulse snapshot"
+          git commit -m "chore(pulse): update cloud pulse heartbeat"
           for attempt in 1 2 3; do
             git push && exit 0
             echo "push rejected (attempt $attempt), rebasing onto latest remote..."
             git pull --rebase origin "${GITHUB_REF_NAME}" || { git rebase --abort || true; exit 1; }
           done
           git push
+
+      - name: Fail workflow after publishing degraded alert
+        if: steps.pulse.outputs.overall_status == 'DEGRADED'
+        run: |
+          echo "::error::Cloud Pulse Guard reported DEGRADED (alert snapshot already published)"
+          exit 1
