@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:10:36.566491Z",
+  "generated_at": "2026-12-21T22:17:03.127811Z",
   "model": "deepseek-v4-flash",
   "personas": [
     {
@@ -17,10 +17,50 @@
   ],
   "items": [
     {
+      "story_id": "story_7f203d481126",
+      "title": "Daybreak 推出 GPT‑6.2 Cyber 及网络安全关键模型 / Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "rank": 1,
+      "reviews": {
+        "cynic": {
+          "score": 52,
+          "review": "版本号点个小数点、名字贴个 Cyber，能力数据和安全评估一个字没晒。"
+        },
+        "paper-police": {
+          "score": 32,
+          "review": "官方博客一家之言，无论文无开源无第三方评测，安全能力数字待复现。"
+        },
+        "pragmatic": {
+          "score": 86,
+          "review": "新模型官方放出，安全/代码审计类任务先拿 API 试一轮；留意是否要单独申请权限。"
+        }
+      }
+    },
+    {
+      "story_id": "story_4d0e90f71a43",
+      "title": "借助 DFlash2 草稿模型，LFM3 在笔记本和手机上最高提速 4.5 倍 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "rank": 2,
+      "reviews": {
+        "cynic": {
+          "score": 64,
+          "review": "4.5倍前挂着“最高”，实际是batch=1时用草稿换来的，并发一上去就露馅。"
+        },
+        "paper-police": {
+          "score": 55,
+          "review": "官方博客给了4.5倍数字，权重若在HF可查但缺第三方复现与评测脚本。"
+        },
+        "pragmatic": {
+          "score": 82,
+          "review": "草稿模型若已开源，端侧推理能白捡几倍吞吐，值得试跑自家延迟。"
+        }
+      }
+    },
+    {
       "story_id": "story_b743ed377d7a",
       "title": "英伟达开源 NOCA 框架，从外部给 AI 操作电脑上锁",
       "url": "https://www.aibase.com/news/33018",
-      "rank": 1,
+      "rank": 3,
       "reviews": {
         "cynic": {
           "score": 58,
@@ -33,46 +73,6 @@
         "pragmatic": {
           "score": 76,
           "review": "开源可 clone，做电脑操作 Agent 的安全边界，先抄它这层外部拦截。"
-        }
-      }
-    },
-    {
-      "story_id": "story_b3833c4f20af",
-      "title": "从提示到行动：在 Isaac Sim 和 Jetson Orin Nano 上用智能体控制 Microduck / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "rank": 2,
-      "reviews": {
-        "cynic": {
-          "score": 62,
-          "review": "仿真里跑通一只鸭子，真机迁移和失败率却只字未提。"
-        },
-        "paper-police": {
-          "score": 50,
-          "review": "官方博客给了实现细节，但无开源仓库也无第三方复现，只能算技术博客。"
-        },
-        "pragmatic": {
-          "score": 74,
-          "review": "仿真加 Jetson 的完整链路教程，做机器人的能直接照抄，没板子只能看看。"
-        }
-      }
-    },
-    {
-      "story_id": "story_df768be74cfc",
-      "title": "代码扫描 webhook：SARIF 上传完成后触发 / Code scanning webhook for completed SARIF uploads",
-      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
-      "rank": 3,
-      "reviews": {
-        "cynic": {
-          "score": 78,
-          "review": "一个 webhook 事件，实用但谈不上高 AI 相关性——标签比功能更会吹。"
-        },
-        "paper-police": {
-          "score": 58,
-          "review": "官方 changelog 只报了事件名和触发条件，缺文档链接与示例代码，没法上手验证。"
-        },
-        "pragmatic": {
-          "score": 74,
-          "review": "CI 里不用再轮询等扫描结果，接个 webhook 就能在 SARIF 处理完立刻触发后续动作。"
         }
       }
     }
