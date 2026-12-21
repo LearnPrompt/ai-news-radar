@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:14:55.838665Z",
+  "generated_at": "2026-12-21T18:10:36.566491Z",
   "model": "deepseek-v4-flash",
   "personas": [
     {
@@ -17,30 +17,10 @@
   ],
   "items": [
     {
-      "story_id": "story_22860ff3d70e",
-      "title": "Bun 1.5 上线提前编译，Claude Code 内存与 CPU 双降 40%",
-      "url": "https://www.aibase.com/news/33007",
-      "rank": 1,
-      "reviews": {
-        "cynic": {
-          "score": 58,
-          "review": "内存和 CPU 各降40%，可测的是什么负载、拿什么版本作对比，原文只字未提。"
-        },
-        "paper-police": {
-          "score": 38,
-          "review": "二手转述的40%降幅，没给benchmark配置和复现步骤，等实测。"
-        },
-        "pragmatic": {
-          "score": 78,
-          "review": "Bun 1.5 的提前编译能直接打包成单一可执行二进制文件，老项目升级前先跑测试；Claude Code 降 40% 内"
-        }
-      }
-    },
-    {
       "story_id": "story_b743ed377d7a",
       "title": "英伟达开源 NOCA 框架，从外部给 AI 操作电脑上锁",
       "url": "https://www.aibase.com/news/33018",
-      "rank": 2,
+      "rank": 1,
       "reviews": {
         "cynic": {
           "score": 58,
@@ -57,22 +37,42 @@
       }
     },
     {
-      "story_id": "story_000e36805763",
-      "title": "deepseek-ai/3FS — 一种高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。 / deepseek-ai/3FS — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "url": "https://github.com/deepseek-ai/3FS",
+      "story_id": "story_b3833c4f20af",
+      "title": "从提示到行动：在 Isaac Sim 和 Jetson Orin Nano 上用智能体控制 Microduck / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "rank": 2,
+      "reviews": {
+        "cynic": {
+          "score": 62,
+          "review": "仿真里跑通一只鸭子，真机迁移和失败率却只字未提。"
+        },
+        "paper-police": {
+          "score": 50,
+          "review": "官方博客给了实现细节，但无开源仓库也无第三方复现，只能算技术博客。"
+        },
+        "pragmatic": {
+          "score": 74,
+          "review": "仿真加 Jetson 的完整链路教程，做机器人的能直接照抄，没板子只能看看。"
+        }
+      }
+    },
+    {
+      "story_id": "story_df768be74cfc",
+      "title": "代码扫描 webhook：SARIF 上传完成后触发 / Code scanning webhook for completed SARIF uploads",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
       "rank": 3,
       "reviews": {
         "cynic": {
-          "score": 82,
-          "review": "开源到位，但6.6TiB/s的成绩全靠自家180节点和RDMA，换个机房未必跑得出。"
+          "score": 78,
+          "review": "一个 webhook 事件，实用但谈不上高 AI 相关性——标签比功能更会吹。"
         },
         "paper-police": {
-          "score": 72,
-          "review": "代码开源、仓库内附设计文档与性能数字，但缺论文与第三方复现，待核实。"
+          "score": 58,
+          "review": "官方 changelog 只报了事件名和触发条件，缺文档链接与示例代码，没法上手验证。"
         },
         "pragmatic": {
-          "score": 76,
-          "review": "仓库开源可直接 clone，但只有自建训练集群、被存储卡住的团队才用得上。"
+          "score": 74,
+          "review": "CI 里不用再轮询等扫描结果，接个 webhook 就能在 SARIF 处理完立刻触发后续动作。"
         }
       }
     }
