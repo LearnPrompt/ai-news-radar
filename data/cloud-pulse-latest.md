@@ -1,25 +1,21 @@
 # Cloud Pulse Guard — Public Freshness & Snapshot Report
 
-- **Checked (UTC)**: `2026-12-25T06:03:01Z`
-- **Checked (Beijing)**: `2026-12-25 14:03:01+08:00`
+- **Checked (UTC)**: `2026-12-25T13:49:39Z`
+- **Checked (Beijing)**: `2026-12-25 21:49:39+08:00`
 - **Overall Status**: `OK`
-- **Substantive Fingerprint (SHA-256)**: `802badb15bcee321…` (`changed=True`)
+- **Substantive Fingerprint (SHA-256)**: `3b79789db6b207b9…` (`changed=True`)
 
 ## Public Endpoint & Repo Status
 
 | Target | Status | HTTP | Latest Date / Commit | Age (h) | Details |
 |---|---|---:|---|---:|---|
 | [ai-daily-radar-tau.vercel.app](https://ai-daily-radar-tau.vercel.app/data-embed.js) | `FRESH` | 200 | `2026-12-25` | 0.0 | days=15, items=30 |
-| [news.learnprompt.pro](https://news.learnprompt.pro/) | `FRESH` | 200 | `2026-12-25T03:06:46Z` | 2.94 | items=254, sites=21 |
-| [aihot.news agent/latest](https://aihot.news/api/v1/agent/latest?limit=30) | `OK` | 200 | `sha:234d22928d29` | - | items=5, changed=True (+0/-2) |
+| [news.learnprompt.pro](https://news.learnprompt.pro/) | `FRESH` | 200 | `2026-12-25T12:13:37Z` | 1.6 | items=215, sites=21 |
+| [aihot.news agent/latest](https://aihot.news/api/v1/agent/latest?limit=30) | `OK` | 200 | `sha:e8738dd5d7f3` | - | items=1, changed=True (+0/-4) |
 | [carl-daily-hub.vercel.app](https://carl-daily-hub.vercel.app/) | `UP` | 200 | `Mon, 21 Dec 2026 05:43:12 GMT` | - | HTTP status only (zero auth) |
-| [LearnPrompt/skillrush-town](https://github.com/LearnPrompt/skillrush-town) | `FRESH` | 200 | `aea8f08` (2026-12-24T07:48:18Z) | 22.25 | chore: update clawhub snapshot |
-| [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) | `FRESH` | 200 | `e8ebfe8` (2026-12-24T22:03:58Z) | 7.98 | chore(data): 同步 goodcase 已发布案例（1190 条）与视频 Skill 清单（75 个，2026-12-25） |
+| [LearnPrompt/skillrush-town](https://github.com/LearnPrompt/skillrush-town) | `FRESH` | 200 | `acde79e` (2026-12-25T07:59:53Z) | 5.83 | chore: update clawhub snapshot |
+| [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) | `FRESH` | 200 | `dbed37d` (2026-12-25T07:51:37Z) | 5.97 | chore: refresh site stats and retest posters |
 
-## AIHOT Latest Top 5 (of 5)
+## AIHOT Latest Top 5 (of 1)
 
 1. [Claude Code 演示 /batch 命令并行处理大型代码任务](https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2) — Ado Kukic (12-25 03:00)
-2. [JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件](https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok) — IT之家 (-)
-3. [Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布](https://aihot.news/items/akjungtn94pzj8ltgnab0aroe) — Pydantic AI 官方文章 (12-24 17:00)
-4. [OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练](https://aihot.news/items/gji9kcux3v287ugbj6nqnetcp) — Latent Space (12-24 16:09)
-5. [蚂蚁 inclusionAI 开源终端编码 Agent Ling-Harness](https://aihot.news/items/ns1p8pxhj6f3460xpynl27285) — 蚂蚁 inclusionAI：GitHub 新仓库 (12-23 12:01)
